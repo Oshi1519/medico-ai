@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+pytesseract
+Pillow
+python-docx
+python-multipart
+python-dotenv
+google-genai
+requests
+aiofiles
+sqlalchemy
+opencv-python-headless
