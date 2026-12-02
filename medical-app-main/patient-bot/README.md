@@ -49,7 +49,7 @@ patient-bot
 Clone the repository:
 
 ```
-git clone https://github.com/021divya/ai-patient-bot.git
+git clone https://github.com/Oshi1519/medico-ai.git
 cd ai-patient-bot
 ```
 
