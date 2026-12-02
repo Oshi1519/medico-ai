@@ -115,7 +115,7 @@ Installation
 
 Clone the repository
 
-git clone https://github.com/021divya/doctor-ai-bot.git
+git clone https://github.com/Oshi1519/medico-ai.git
 
 Navigate into the project folder
 
